@@ -139,10 +139,9 @@ systemctl stop firewalld; systemctl disable firewalld
 
 ## Installing Kubernetes on Master node
 
-**(Centos 7.4 - 3.10.0-862.3.2 kernel)**
-
 1. Prepare the node by running the following pre-requisites
-  ```
+
+```
 sudo setenforce 0
 swapoff -a
 ```
@@ -237,7 +236,6 @@ systemctl stop firewalld; systemctl disable firewalld
   ```
 
 ## Installing Kubernetes on Compute (k8s slave/minion) nodes
-**(Centos 7.4 - 3.10.0-862.3.2 kernel)**
 
 1. Prepare the node by running the following pre-requisites
   ```
